@@ -18,15 +18,5 @@
         "Days": "5",
         "Valid": "5",
         "Expiration": "23\/12\/2026"
-    },
-    {
-        "Users": "3",
-        "Name": "Admin",
-        "Key": "410be47cab22c1a8",
-        "Start": "18\/12\/2026",
-        "Month": "12",
-        "Days": "0",
-        "Valid": "365",
-        "Expiration": "18\/12\/2027"
     }
 ]
