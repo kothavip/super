@@ -1,14 +1,5 @@
 [
     {
-        "Users": "2",
-        "Name": "Disk",
-        "Key": "cebb9adc82bcf25d",
-        "Start": "23\/08\/2026",
-        "Month": "12",
-        "Valid": "365",
-        "Expiration": "23\/08\/2027"
-    },
-    {
         "Users": "3",
         "Name": "trn",
         "Key": "0f50b05d069c3600",
